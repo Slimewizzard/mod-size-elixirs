@@ -1,0 +1,65 @@
+[worldserver]
+
+########################################
+# mod-size-elixirs configuration
+########################################
+#
+#    SizeElixirs.Enable
+#        Description: Master switch for the module.
+#        Default:     1 (enabled)
+
+SizeElixirs.Enable = 1
+
+#
+#    SizeElixirs.MaxSteps
+#        Description: Maximum number of steps (stacks) in each direction (grow/shrink).
+#        Default:     5
+
+SizeElixirs.MaxSteps = 5
+
+#
+#    SizeElixirs.GrowStepScale
+#        Description: Scale change per GROW step. Final scale = 1.0 + step * GrowStepScale.
+#                     e.g. 0.03 -> +5 steps = 1.15 scale.
+#        Default:     0.03
+
+SizeElixirs.GrowStepScale = 0.03
+
+#
+#    SizeElixirs.ShrinkStepScale
+#        Description: Scale change per SHRINK step. Final scale = 1.0 - step * ShrinkStepScale.
+#                     e.g. 0.018 -> -5 steps = 0.91 scale.
+#        Default:     0.018
+
+SizeElixirs.ShrinkStepScale = 0.018
+
+#
+#    SizeElixirs.MinScale / SizeElixirs.MaxScale
+#        Description: Hard safety clamps on the final object scale.
+#        Default:     0.30 / 3.00
+
+SizeElixirs.MinScale = 0.30
+SizeElixirs.MaxScale = 3.00
+
+#
+#    SizeElixirs.Duration
+#        Description: How long (seconds) the size buff lasts, refreshed on each use.
+#                     Persists across relog while time remains, then auto-reverts.
+#                     The item's own cooldown (the "GCD" swirl) is set on the spell.
+#        Default:     3600 (1 hour)
+
+SizeElixirs.Duration = 3600
+
+#
+#    SizeElixirs.AllowInCombat
+#        Description: Allow using the elixirs while in combat.
+#        Default:     0 (not allowed)
+
+SizeElixirs.AllowInCombat = 0
+
+#
+#    SizeElixirs.Announce
+#        Description: Send the player a chat message when their size changes.
+#        Default:     1 (announce)
+
+SizeElixirs.Announce = 1
